@@ -1,0 +1,9 @@
+num = int(input())
+d4 = num % 10
+d3 = (num // 10) % 10
+d2 = (num // 100) % 10 
+d1 = (num // 1000) % 10
+res1 = d1 + d2 + d3 + d4
+res2 = d1 * d2 * d3 * d4
+print('Сумма цифр =', res1)
+print('Произведение цифр =', res2)
